@@ -6239,16 +6239,16 @@
         },
         {
             "name": "liberusoftware/identity-core-filament",
-            "version": "1.8.3",
+            "version": "1.8.4",
             "source": {
                 "type": "git",
                 "url": "https://github.com/liberusoftware/module-identity-core-filament.git",
-                "reference": "c59c2ae7ec0cf73160ef8d7ec23e07d70db6fd63"
+                "reference": "5c679dd74ceeb5e4e12928a94480ab5283df17c7"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/liberusoftware/module-identity-core-filament/zipball/c59c2ae7ec0cf73160ef8d7ec23e07d70db6fd63",
-                "reference": "c59c2ae7ec0cf73160ef8d7ec23e07d70db6fd63",
+                "url": "https://api.github.com/repos/liberusoftware/module-identity-core-filament/zipball/5c679dd74ceeb5e4e12928a94480ab5283df17c7",
+                "reference": "5c679dd74ceeb5e4e12928a94480ab5283df17c7",
                 "shasum": ""
             },
             "require": {
@@ -6258,7 +6258,7 @@
                 "php": "^8.5"
             },
             "require-dev": {
-                "liberusoftware/package-testbench": "^1.5",
+                "liberusoftware/package-testbench": "^1.8",
                 "pestphp/pest": "^5.3.3"
             },
             "type": "liberu-module",
