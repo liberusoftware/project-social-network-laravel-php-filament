@@ -97,11 +97,11 @@
   },
   "liberusoftware/identity-core-filament": {
     "path": "modules/identity-core-filament",
-    "reference": "4b1cd32a207d3b1c267f236eef87139d3fb700e4",
+    "reference": "5c679dd74ceeb5e4e12928a94480ab5283df17c7",
     "repository": "https://github.com/liberusoftware/module-identity-core-filament",
-    "source_signature": "ecebf2eea53d2f2b393e316069f6d1d4527f6871dabcd3726a95fb6fe336f78d",
-    "source_tree": "e3c6e453e8b15c88b8d76e56a0fd12d89bbf274a",
-    "version": "1.8.1"
+    "source_signature": "8a91c359c905b6c1e54a457dbb938d8a5d8d2ce71a863e17520b2576d93822f0",
+    "source_tree": "5d1299cbbd2d663db19f129a6c68348b44337215",
+    "version": "1.8.4"
   },
   "liberusoftware/identity-socialstream": {
     "path": "modules/identity-socialstream",
@@ -641,11 +641,11 @@
   },
   "liberusoftware/module-webhooks-api": {
     "path": "modules/webhooks-api",
-    "reference": "84f92d21ec119f3a0fcaa7421ca5bf135ee64e1d",
+    "reference": "141eca40ea72907e5e753bbd31f7410ebf0822a6",
     "repository": "https://github.com/liberusoftware/module-webhooks-api",
     "source_signature": "221760e23f6845283beb9cd85c88c0e147ddf187875dc600ffd2d7312e146817",
-    "source_tree": "8b7e1bbbd2ba9b4c148e669736bda2c349a5a284",
-    "version": "0.1.0"
+    "source_tree": "b656a7964bd7c367712ebf08da0dcc5dbee73b01",
+    "version": "1.0.2"
   },
   "liberusoftware/notifications": {
     "path": "modules/notifications",
@@ -713,11 +713,11 @@
   },
   "liberusoftware/search": {
     "path": "modules/search",
-    "reference": "f9c408c21d06f8b8fdc373eb1740f72a859a5c4e",
+    "reference": "74f59b1b1b8c60fc8afdd8e45978945e1666339d",
     "repository": "https://github.com/liberusoftware/module-search",
-    "source_signature": "d20349cdfe87e2921d981a0355149bb2442ac93093f86f2fa38a0f0954a20e8c",
-    "source_tree": "d76b3eebc0b5b37740aa206eb63d4a55f8988fcb",
-    "version": "1.9.1"
+    "source_signature": "1a6ed071ed87db5838041de0d0b0294068548f39bd661a1bcf4a18a7b1b2a8fc",
+    "source_tree": "4956adf2d4dfd75949c966f82bd325c626ac4651",
+    "version": "1.9.4"
   },
   "liberusoftware/search-api": {
     "path": "modules/search-api",
@@ -833,10 +833,10 @@
   },
   "liberusoftware/webhooks": {
     "path": "modules/webhooks",
-    "reference": "2a2668992a2eb41f4b5f0efdc65078e4c768bea1",
+    "reference": "a0d93ab3db0b60ff1a3f041526d3b7c01307407d",
     "repository": "https://github.com/liberusoftware/module-webhooks",
-    "source_signature": "50b88f92b3a65f14b4d6ba93b37249e297627e9160c528a031d8c1f404065cec",
-    "source_tree": "bb57aab4fb7f8786aa85da20f895235537195aa4",
-    "version": "1.6.0"
+    "source_signature": "327b0cf91f05f5b9c3f0d37dd8077c323f4935c0971cc16f1418a1e2560fbebc",
+    "source_tree": "f57f600956f34d87eef5fa941d81d2772b9f3b4a",
+    "version": "1.6.1"
   }
 }
